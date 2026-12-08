@@ -1,4 +1,4 @@
-# Hi, I'm Hirave Vaishnavi Pandurang 👋
+# Hi, I'm Hirave Vaishnavi 👋
 
 ### 💻 Aspiring Software Developer
 
